@@ -1,109 +1,103 @@
 <div align="center">
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · anjannakaram</sub></p>
-<h1>Anjanna Karam</h1>
-<h2>Backend or systems engineer</h2>
-<p>Diploma in Cyber Physical Systems &amp; Security (CPS) at Government Institute of Electronics | Cyber Security • IoT | Python • Streamlit | Learning by building</p>
-<p><strong>● Building and sharing work in public</strong></p>
-<p><sub>Based in Hyderabad </sub></p>
-<p><a href="https://github.com/anjannakaram">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/195402447?u=ac06a483e83cd689cf126c6a1e22857e17529610&amp;v=4" width="180" alt="Anjanna Karam GitHub avatar" />
-</td>
-</tr>
-</table>
+<img src="./assets/galaxy.svg" width="100%" alt="Anjanna Karam: cybersecurity, backend development and systems" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=22D3EE&center=true&vCenter=true&width=600&lines=Backend+developer+in+the+making;Learning+cybersecurity;Python+%2B+C;Aspiring+systems+engineer" alt="Typing introduction" />
+
+[![GitHub](https://img.shields.io/badge/GitHub-anjannakaram-7c3aed?style=for-the-badge&logo=github&logoColor=white)](https://github.com/anjannakaram)
+
 </div>
 
-<h2>What teams can evaluate quickly</h2>
+## 🌌 About Me
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Backend or systems engineer · Python</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>6 repositories · 1 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>14 contributions · 5 active days</p></td>
-</tr>
-</table>
+I'm a student who learns by building. My focus is backend development, with a strong interest in cybersecurity and how computer systems work underneath.
 
-<p><sub>Diploma in Cyber Physical Systems &amp; Security (CPS) at Government Institute of Electronics | Cyber Security • IoT | Python • Streamlit | Learning by building</sub></p>
+```python
+anjanna = {
+    "languages": ["Python", "C"],
+    "focus": ["Backend development", "Cybersecurity", "Systems"],
+    "approach": "Learn it, build it, break it, fix it",
+}
+```
 
-<h2>Proof at a glance</h2>
+## 🛠️ Tech Stack
 
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>6</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>1</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>14</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
-
-<p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=anjannakaram"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=anjannakaram&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F195402447%3Fu%3Dac06a483e83cd689cf126c6a1e22857e17529610%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=anjannakaram&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F195402447%3Fu%3Dac06a483e83cd689cf126c6a1e22857e17529610%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Anjanna Karam GitHub proof metrics" />
-</picture></a>
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/C-5C6BC0?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
-<h2>Selected work</h2>
+## 🧭 Learning Roadmap
 
-<table width="100%">
+| 🛡️ Cybersecurity | ⚙️ Backend |
+|---|---|
+| Networking fundamentals | REST APIs with Python |
+| Linux and the command line | SQL and database design |
+| Web security (OWASP Top 10) | Authentication and authorization |
+| Cryptography basics | Testing and deployment |
+
+## 🚀 Featured Projects
+
+<table>
 <tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=anjannakaram&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F195402447%3Fu%3Dac06a483e83cd689cf126c6a1e22857e17529610%26v%3D4&repos=anjannakaram%2Fecet-prediction&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=anjannakaram&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F195402447%3Fu%3Dac06a483e83cd689cf126c6a1e22857e17529610%26v%3D4&repos=anjannakaram%2Fecet-prediction&v=recruiter-projects-1&mode=dark" width="100%" alt="Anjanna Karam selected projects" />
-</picture>
+<td width="50%" valign="top">
+
+### ⚡ ECT Prediction
+A prediction project for ECT.
+
+<a href="https://github.com/anjannakaram/ect-prediction"><img src="https://github-readme-stats.vercel.app/api/pin/?username=anjannakaram&repo=ect-prediction&bg_color=0d0b1e&title_color=a78bfa&text_color=e2e8f0&icon_color=22d3ee&hide_border=true" alt="⚡ ECT Prediction repository card" /></a>
+
 </td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/anjannakaram/ecet-prediction">ecet-prediction</a></h3>
-<p>A selected public project.</p>
-<p><sub>Python · ⭐ 1 · 🍴 0</sub></p>
-<p><a href="https://github.com/anjannakaram/ecet-prediction">Read the repository →</a></p>
+<td width="50%" valign="top">
+
+### 🏠 House Price
+A project exploring house prices.
+
+<a href="https://github.com/anjannakaram/houseprice"><img src="https://github-readme-stats.vercel.app/api/pin/?username=anjannakaram&repo=houseprice&bg_color=0d0b1e&title_color=a78bfa&text_color=e2e8f0&icon_color=22d3ee&hide_border=true" alt="🏠 House Price repository card" /></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📈 House Price Prediction
+Predicting house prices.
+
+<a href="https://github.com/anjannakaram/houseprice_prediction"><img src="https://github-readme-stats.vercel.app/api/pin/?username=anjannakaram&repo=houseprice_prediction&bg_color=0d0b1e&title_color=a78bfa&text_color=e2e8f0&icon_color=22d3ee&hide_border=true" alt="📈 House Price Prediction repository card" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🎓 Admission Prediction
+Predicting admission outcomes.
+
+<a href="https://github.com/anjannakaram/admission_prediction"><img src="https://github-readme-stats.vercel.app/api/pin/?username=anjannakaram&repo=admission_prediction&bg_color=0d0b1e&title_color=a78bfa&text_color=e2e8f0&icon_color=22d3ee&hide_border=true" alt="🎓 Admission Prediction repository card" /></a>
+
 </td>
 </tr>
 </table>
 
-<table width="100%">
-<tr>
+## 📊 GitHub Statistics
 
-</tr>
-</table>
+<div align="center">
 
-<h2>Technical toolkit</h2>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=anjannakaram&show_icons=true&bg_color=0d0b1e&title_color=a78bfa&text_color=e2e8f0&icon_color=22d3ee&hide_border=true" alt="GitHub statistics" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anjannakaram&layout=compact&bg_color=0d0b1e&title_color=a78bfa&text_color=e2e8f0&icon_color=22d3ee&hide_border=true" alt="Most used languages" />
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=anjannakaram&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F195402447%3Fu%3Dac06a483e83cd689cf126c6a1e22857e17529610%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=anjannakaram&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F195402447%3Fu%3Dac06a483e83cd689cf126c6a1e22857e17529610%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Anjanna Karam technology stack" />
-</picture>
-</p>
+<img src="https://streak-stats.demolab.com?user=anjannakaram&background=0D0B1E&ring=A78BFA&fire=F472B6&currStreakLabel=22D3EE&sideLabels=C4B5FD&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8&hide_border=true" alt="Contribution streak" />
 
-<table width="100%">
-<tr>
-<td width="100%" align="center"><strong>Python</strong><br /><sub>100% of public code</sub></td>
-</tr>
-</table>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=anjannakaram&bg_color=0d0b1e&color=c4b5fd&line=a78bfa&point=22d3ee&area=true&hide_border=true" alt="Contribution activity graph" />
 
-<h2>Consistency signal</h2>
+<img width="100%" src="https://raw.githubusercontent.com/anjannakaram/anjannakaram/output/snake.svg" alt="Snake eating the contribution graph" />
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=anjannakaram&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F195402447%3Fu%3Dac06a483e83cd689cf126c6a1e22857e17529610%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=anjannakaram&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F195402447%3Fu%3Dac06a483e83cd689cf126c6a1e22857e17529610%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Anjanna Karam contribution activity" />
-</picture>
-</p>
+</div>
 
-<hr />
+---
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/anjannakaram">GitHub</a></td>
-</tr>
-</table>
+<div align="center">
 
-<p align="center"><sub>Anjanna Karam · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=anjannakaram">GitSkins</a></sub></p>
+**Thanks for stopping by. Keep looking up.** ✨
+
+</div>
